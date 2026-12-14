@@ -1,0 +1,19 @@
+# Keep the first snapshot limited to the model and its directory structure.
+*
+!*/
+!/.gitignore
+!/README.md
+!/pyproject.toml
+!/configs/.gitkeep
+!/data/.gitkeep
+!/docs/.gitkeep
+!/examples/xjtu/xjtu/.gitkeep
+!/metadata/.gitkeep
+!/scripts/.gitkeep
+!/src/batteryfm/__init__.py
+!/src/batteryfm/native_data.py
+!/src/batteryfm/native_lm.py
+!/src/batteryfm/physical_tower.py
+!/src/batteryfm/readout.py
+!/src/batteryfm/signal_data.py
+!/src/batteryfm/signal_tower.py
